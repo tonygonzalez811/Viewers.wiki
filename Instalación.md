@@ -21,7 +21,7 @@ It's a step-by-step guide to install the Ohif viewer
 * mongod &
 
 # Install the OHIFViewer application
-* cd /opt/Viewers/OHIFViewer/
+* cd /home/autana/Viewers/OHIFViewer/
 * npm install --production
 * export METEOR_PACKAGE_DIRS="/home/autana/Viewers/Packages/"
 * export METEOR_SETTINGS=$(cat /home/autana/Viewers/config/dcm4cheeDIMSE.json)
@@ -36,7 +36,7 @@ PACKAGE_DIRS="../Packages" meteor --settings ../config/dcm4cheeDIMSE.json
 # Web Service URLs from DCM4CHEE:
 Original source here: https://github.com/dcm4che/dcm4chee-arc-light/wiki/Running-on-Docker#web-service-urls
 
-> - Archive UI: <http://localhost:8080/dcm4chee-arc/ui> - if secured, login with
+> - Archive UI: <http://localhost:8080/dcm4chee-arc/ui2> - if secured, login with
 
 >     Username | Password | Role
 >     --- | --- | ---
@@ -45,7 +45,7 @@ Original source here: https://github.com/dcm4che/dcm4chee-arc-light/wiki/Running
 > - Keycloak Administration Console: <http://localhost:8080/auth>, login with Username: `admin`, Password: `admin`.
 > - Wildfly Administration Console: <http://localhost:9990>, login with Username: `admin`, Password: `admin`.
 > - Kibana UI: <http://localhost:5601>
-> - DICOM QIDO-RS Base URL: <http://localhost:8080/dcm4chee-arc/aets/DCM4CHEE/rs>
-> - DICOM STOW-RS Base URL: <http://localhost:8080/dcm4chee-arc/aets/DCM4CHEE/rs>
-> - DICOM WADO-RS Base URL: <http://localhost:8080/dcm4chee-arc/aets/DCM4CHEE/rs>
-> - DICOM WADO-URI: <http://localhost:8080/dcm4chee-arc/aets/DCM4CHEE/wado>
+> - DICOM QIDO-RS Base URL: <http://localhost:8080/dcm4chee-arc/aets/AUTANA/rs>
+> - DICOM STOW-RS Base URL: <http://localhost:8080/dcm4chee-arc/aets/AUTANA/rs>
+> - DICOM WADO-RS Base URL: <http://localhost:8080/dcm4chee-arc/aets/AUTANA/rs>
+> - DICOM WADO-URI: <http://localhost:8080/dcm4chee-arc/aets/AUTANA/wado>
