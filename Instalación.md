@@ -9,7 +9,7 @@ It's a step-by-step guide to install the Ohif viewer
 * curl https://install.meteor.com/ | sh
 
 # Download/Clone the OHIFViewer repo
-* cd /opt
+* cd ~
 * git clone https://github.com/OHIF/Viewers
 * cd Viewers
 
