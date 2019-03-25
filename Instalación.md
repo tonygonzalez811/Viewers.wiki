@@ -10,7 +10,7 @@ It's a step-by-step guide to install the Ohif viewer
 
 # Download/Clone the OHIFViewer repo
 * cd ~
-* git clone https://github.com/OHIF/Viewers
+* git clone https://github.com/tonygonzalez811/Viewers
 * cd Viewers
 
 # Prepare the MongoDB
